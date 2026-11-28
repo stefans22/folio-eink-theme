@@ -1,0 +1,105 @@
+# Folio E-Ink theme for Home Assistant: pure grayscale, no borders, shadows or dividers.
+# Install: copy to <config>/themes/folio.yaml, add to configuration.yaml:
+#   frontend:
+#     themes: !include_dir_merge_named themes
+# then run "frontend.reload_themes" and pick "Folio E-Ink" in your profile (or per dashboard view).
+Folio E-Ink:
+  # Base: tuned for an 8-bit (256 level) grayscale panel, so mid-grays render cleanly.
+  # Page and cards are both white: the dashboard reads as one sheet, no visible card edges.
+  primary-background-color: "#ffffff"
+  secondary-background-color: "#e0e0e0"
+  card-background-color: "#ffffff"
+  ha-card-background: "#ffffff"
+  primary-text-color: "#000000"
+  secondary-text-color: "#555555"
+  disabled-text-color: "#999999"
+  text-primary-color: "#ffffff"   # text on primary-colored elements (buttons)
+  primary-color: "#000000"
+  accent-color: "#000000"
+  light-primary-color: "#dddddd"
+  dark-primary-color: "#000000"
+
+  # The clean part: separate by whitespace, not lines.
+  divider-color: "transparent"
+  ha-card-border-width: "0"
+  ha-card-border-color: "transparent"
+  ha-card-box-shadow: "none"
+  ha-card-border-radius: "12px"
+  app-header-border-bottom: "none"
+
+  # Header and sidebar blend into the page
+  app-header-background-color: "#ffffff"
+  app-header-text-color: "#000000"
+  sidebar-background-color: "#ffffff"
+  sidebar-text-color: "#000000"
+  sidebar-icon-color: "#000000"
+  sidebar-selected-text-color: "#000000"
+  sidebar-selected-icon-color: "#000000"
+  sidebar-selected-background-color: "#e0e0e0"
+
+  # States: on = black, off = gray
+  state-icon-color: "#000000"
+  state-active-color: "#000000"
+  state-inactive-color: "#999999"
+  state-on-color: "#000000"
+  state-off-color: "#999999"
+  state-unavailable-color: "#cccccc"
+  paper-item-icon-color: "#000000"
+  paper-item-icon-active-color: "#000000"
+
+  # Status colors
+  error-color: "#000000"
+  warning-color: "#000000"
+  success-color: "#000000"
+  info-color: "#000000"
+
+  # HA derives most domain/state colors (tile cards, badges, climate, ...) from
+  # this named palette, so flattening it to grays makes everything grayscale.
+  red-color: "#000000"
+  pink-color: "#000000"
+  purple-color: "#000000"
+  deep-purple-color: "#000000"
+  indigo-color: "#000000"
+  blue-color: "#000000"
+  light-blue-color: "#000000"
+  cyan-color: "#000000"
+  teal-color: "#000000"
+  green-color: "#000000"
+  light-green-color: "#000000"
+  lime-color: "#000000"
+  yellow-color: "#000000"
+  amber-color: "#000000"
+  orange-color: "#000000"
+  deep-orange-color: "#000000"
+  brown-color: "#000000"
+  grey-color: "#999999"
+  blue-grey-color: "#555555"
+  light-grey-color: "#dddddd"
+  dark-grey-color: "#555555"
+  black-color: "#000000"
+  white-color: "#ffffff"
+  disabled-color: "#999999"
+
+  # Graphs: distinct gray steps so multiple series stay readable
+  graph-color-1: "#000000"
+  graph-color-2: "#666666"
+  graph-color-3: "#aaaaaa"
+  graph-color-4: "#333333"
+  graph-color-5: "#888888"
+  graph-color-6: "#bbbbbb"
+  graph-color-7: "#4d4d4d"
+  graph-color-8: "#999999"
+  history-unavailable-color: "transparent"
+
+  # Controls
+  switch-checked-color: "#000000"
+  switch-checked-button-color: "#000000"
+  switch-checked-track-color: "#999999"
+  switch-unchecked-button-color: "#ffffff"
+  switch-unchecked-track-color: "#999999"
+  input-fill-color: "#ffffff"
+  mdc-theme-primary: "#000000"
+  mdc-theme-secondary: "#000000"
+  mdc-theme-surface: "#ffffff"
+  mdc-theme-on-primary: "#ffffff"
+  mdc-dialog-scrim-color: "rgba(0, 0, 0, 0.3)"
