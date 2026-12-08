@@ -19,6 +19,11 @@ Folio E-Ink:
   light-primary-color: "#dddddd"
   dark-primary-color: "#000000"
 
+  # HA multiplies all its ha-font-size-* steps by this scale.
+  ha-font-size-scale: "1.2"
+  # Weather forecast card icons (HA default 40px).
+  forecast-icon-size: "56px"
+
   # The clean part: separate by whitespace, not lines.
   divider-color: "transparent"
   ha-card-border-width: "0"
@@ -47,10 +52,11 @@ Folio E-Ink:
   paper-item-icon-color: "#000000"
   paper-item-icon-active-color: "#000000"
 
-  # Status colors
-  error-color: "#000000"
-  warning-color: "#000000"
-  success-color: "#000000"
+  # Status colors. Gauge severity segments use success/warning/error, so they get
+  # distinct grays (darker = more severe); error stays lighter than black so the needle shows.
+  error-color: "#555555"
+  warning-color: "#999999"
+  success-color: "#cccccc"
   info-color: "#000000"
 
   # HA derives most domain/state colors (tile cards, badges, climate, ...) from
