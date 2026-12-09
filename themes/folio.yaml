@@ -5,11 +5,11 @@
 # then run "frontend.reload_themes" and pick "Folio E-Ink" in your profile (or per dashboard view).
 Folio E-Ink:
   # Base: tuned for an 8-bit (256 level) grayscale panel, so mid-grays render cleanly.
-  # Page and cards are both white: the dashboard reads as one sheet, no visible card edges.
+  # White page, light gray cards: entries stand apart without borders or shadows.
   primary-background-color: "#ffffff"
   secondary-background-color: "#e0e0e0"
-  card-background-color: "#ffffff"
-  ha-card-background: "#ffffff"
+  card-background-color: "#f0f0f0"
+  ha-card-background: "#f0f0f0"
   primary-text-color: "#000000"
   secondary-text-color: "#555555"
   disabled-text-color: "#999999"
