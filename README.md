@@ -58,6 +58,10 @@ Files installed by HACS are overwritten on update, so keep a copy of your change
 - Use tile and entity cards with few rows. They read best at a glance.
 - Avoid animated cards and camera feeds. E-ink refreshes slowly.
 
+## Releases
+
+Versions are released automatically by [semantic-release](https://semantic-release.gitbook.io/) from [Conventional Commits](https://www.conventionalcommits.org/) on `main`: `fix:` → patch, `feat:` → minor, `feat!:` / `BREAKING CHANGE:` → major. Each release becomes a GitHub release, which HACS shows as the theme's version and offers as an update.
+
 ## License
 
 [MIT](LICENSE)
